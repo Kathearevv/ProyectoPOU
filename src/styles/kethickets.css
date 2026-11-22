@@ -1,0 +1,355 @@
+:root {
+  /* Paleta Bosque Pino */
+  --pino-abismo: #182c25;
+  --pino-profundo: #17392b;
+  --pino-bosque: #13442f;
+  --pino-esmeralda: #0e5332;
+
+  /* Tonos elegantes de contraste y acento */
+  --pino-claro: #1c6b43;
+  --marfil-texto: #f3f7f4;
+  --salvia-suave: #c7d6ce;
+  --dorado-sutil: #d6b86a;
+  --borde-elegante: rgba(214, 184, 106, 0.28);
+  --borde-pino: #245c43;
+  --error-texto: #fecaca;
+  --error-fondo: #7f1d1d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: var(--pino-abismo);
+  color: var(--marfil-texto);
+  line-height: 1.55;
+}
+
+p,
+span,
+input,
+select,
+button,
+label,
+td,
+th {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select {
+  font-size: 0.95rem;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--dorado-sutil);
+  outline-offset: 2px;
+}
+
+.kt-header {
+  background-color: var(--pino-profundo);
+  border-bottom: 1px solid var(--borde-elegante);
+  padding: 1.1rem 1rem;
+}
+
+.kt-header-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.kt-brand {
+  margin: 0;
+  font-size: 1.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--marfil-texto);
+}
+
+.kt-brand span {
+  color: var(--dorado-sutil);
+  font-family: 'Georgia', serif;
+}
+
+.kt-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.kt-btn {
+  border: 1px solid var(--borde-elegante);
+  border-radius: 6px;
+  padding: 0.6rem 1.05rem;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background-color: var(--pino-esmeralda);
+  color: var(--marfil-texto);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.kt-btn:hover {
+  background-color: var(--pino-claro);
+  border-color: var(--dorado-sutil);
+}
+
+.kt-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.kt-btn-secundario {
+  background-color: var(--pino-bosque);
+  color: var(--salvia-suave);
+}
+
+.kt-btn-secundario:hover {
+  background-color: var(--pino-esmeralda);
+  color: var(--marfil-texto);
+}
+
+.kt-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.kt-grid-eventos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.kt-card {
+  background-color: var(--pino-profundo);
+  border: 1px solid var(--borde-elegante);
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+.kt-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--borde-pino);
+}
+
+.kt-badge {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--pino-bosque);
+  border: 1px solid var(--borde-elegante);
+  color: var(--dorado-sutil);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.kt-input,
+.kt-select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--borde-pino);
+  background-color: var(--pino-abismo);
+  color: var(--marfil-texto);
+}
+
+.kt-alerta-error {
+  background-color: var(--error-fondo);
+  color: var(--error-texto);
+  border: 1px solid #f87171;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.kt-alerta-exito {
+  background-color: var(--pino-bosque);
+  color: var(--marfil-texto);
+  border: 1px solid var(--dorado-sutil);
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+}
+
+.kt-qr-box {
+  background-color: var(--pino-bosque);
+  border: 1px solid var(--dorado-sutil);
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.kt-tabla-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.kt-tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.kt-tabla th,
+.kt-tabla td {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--borde-pino);
+}
+
+.kt-tabla th {
+  color: var(--dorado-sutil);
+  font-weight: 600;
+}
+
+/* Breakpoint 1: Celular (375px) */
+@media (max-width: 767px) {
+  .kt-container {
+    padding: 0.85rem;
+  }
+
+  .kt-nav {
+    width: 100%;
+  }
+
+  .kt-nav .kt-btn {
+    flex: 1 1 auto;
+    font-size: 0.85rem;
+    padding: 0.5rem 0.65rem;
+  }
+}
+
+/* Breakpoint 2: Tablet (768px) */
+@media (min-width: 768px) and (max-width: 1439px) {
+  .kt-container {
+    padding: 1.5rem;
+  }
+
+  .kt-grid-eventos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Breakpoint 3: Escritorio (1440px) */
+@media (min-width: 1440px) {
+  .kt-container {
+    padding: 2rem;
+  }
+
+  .kt-grid-eventos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Menú lateral izquierdo (drawer) */
+.kt-brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.kt-menu-btn {
+  white-space: nowrap;
+}
+
+.kt-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  z-index: 90;
+}
+
+.kt-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(300px, 84vw);
+  background-color: var(--pino-profundo);
+  border-right: 1px solid var(--borde-elegante);
+  z-index: 100;
+  transform: translateX(-100%);
+  transition: transform 0.24s ease;
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem;
+  overflow-y: auto;
+}
+
+.kt-drawer.is-open {
+  transform: translateX(0);
+}
+
+.kt-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--borde-elegante);
+}
+
+.kt-drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 1rem;
+}
+
+.kt-drawer-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dorado-sutil);
+  margin-top: 0.65rem;
+  margin-bottom: 0.15rem;
+}
+
+.kt-drawer-link {
+  text-align: left;
+  background: transparent;
+  color: var(--marfil-texto);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.kt-drawer-link:hover,
+.kt-drawer-link.active {
+  background-color: var(--pino-bosque);
+  border-color: var(--borde-elegante);
+  color: var(--dorado-sutil);
+}
