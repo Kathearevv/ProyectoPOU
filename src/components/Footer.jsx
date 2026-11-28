@@ -24,7 +24,7 @@ export default function Footer({ onDataReset }) {
             </span>
             <span className="brand-text">
               <strong>Kethickets</strong>
-              <small>Smart Ticket · El Salvador</small>
+              <small> El Salvador</small>
             </span>
           </div>
           <p>
@@ -64,7 +64,7 @@ export default function Footer({ onDataReset }) {
 
       <div className="footer-bottom">
         <span>© 2026 Kethickets — Todos los derechos reservados.</span>
-        <span>Diseño Smart Ticket · Verde Oliva y Dorado</span>
+        <span>Diseño sv · Verde Oliva y Dorado</span>
       </div>
     </footer>
   );

@@ -53,7 +53,7 @@ export default function Navbar({ onApplyUpdate }) {
           </span>
           <span className="brand-text">
             <strong>Kethickets</strong>
-            <small>Smart Ticket SV</small>
+            <small>SV</small>
           </span>
         </Link>
 
