@@ -93,7 +93,7 @@ export default function HomePage({ refreshSignal }) {
             }}
           />
           <div className="hero-ticket-preview">
-            <span className="preview-tag">SMART TICKET PASS</span>
+            <span className="preview-tag"> SV PASS</span>
             <strong>Estadio Cuscatlán · VIP</strong>
             <small>Validación instantánea con código QR único</small>
           </div>
