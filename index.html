@@ -1,10 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>kethickets</title>
+    <meta name="theme-color" content="#3f5938" />
+    <meta
+      name="description"
+      content="Kethickets — Plataforma de venta y gestión de boletos para conciertos, teatro y deportes en El Salvador."
+    />
+    <link rel="icon" type="image/png" sizes="192x192" href="/ProyectoPOU/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/ProyectoPOU/icons/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Kethickets — Boletos y Eventos</title>
+    <script>
+      (function () {
+        var saved = sessionStorage.getItem('kethickets_redirect_path');
+        if (saved) {
+          sessionStorage.removeItem('kethickets_redirect_path');
+          window.history.replaceState(null, '', '/ProyectoPOU' + saved);
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3f5938" />
+    <title>Kethickets — Boletos y Eventos</title>
+    <script>
+      (function () {
+        var repoBase = '/ProyectoPOU';
+        var path = window.location.pathname;
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        if (path.indexOf(repoBase) === 0) {
+          var subPath = path.slice(repoBase.length) || '/';
+          sessionStorage.setItem('kethickets_redirect_path', subPath + search + hash);
+          window.location.replace(repoBase + '/');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Activa JavaScript para utilizar Kethickets.</noscript>
+  </body>
+</html>
