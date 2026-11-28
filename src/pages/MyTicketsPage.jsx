@@ -141,4 +141,4 @@ export default function MyTicketsPage({ refreshSignal }) {
       )}
     </div>
   );
-}s
+}
